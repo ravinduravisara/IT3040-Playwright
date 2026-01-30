@@ -1,0 +1,240 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "name": "Simple sentence conversion",
+    "type": "positive",
+    "input": "mama gedhara yanavaa.",
+    "expectedContains": "ගෙදර"
+  },
+  {
+  "id": "Pos_Fun_0002",
+  "name": "Long informal request sentence conversion",
+  "type": "positive",
+  "input": "mata ada class enna wenne na. oyata pluwanda mata note eka dhenna. thava monavaa hari thibboth mata msg ekak dala thiyanna.",
+  "expectedContains": "මට"
+  },
+  {
+  "id": "Pos_Fun_0003",
+  "name": "Polite request question sentence conversion",
+  "type": "positive",
+  "input": "mata oyagen podi request ekak karanna puluvuvan dha?",
+  "expectedContains": "පුලුවුවන් ද"
+  },
+  {
+  "id": "Pos_UI_0001",
+  "name": "Simple sentence conversion",
+  "type": "positive",
+  "input": "man gedhara yanavaa",
+  "expectedContains": "ගෙදර"
+},
+ {
+  "id": "Pos_Fun_0004",
+  "name": "Sentence expressing urgency and responsibility",
+  "type": "positive",
+  "input": "oyaa monava kivuvath api e vaede ikmnata Bhaara dhenna ohone.",
+  "expectedContains": "භාර"
+},
+ {
+  "id": "Pos_Fun_0005",
+  "name": "Imperative sentence expressing urgency",
+  "type": "positive",
+  "input": "oyaa vaahaama enna",
+  "expectedContains": "වාහාම"
+},
+ {
+  "id": "Pos_Fun_0006",
+  "name": "Casual imperative slang sentence conversion",
+  "type": "positive",
+  "input": "menna mehe varen ban",
+  "expectedContains": "වරෙන්"
+},
+ {
+  "id": "Pos_Fun_0007",
+  "name": "Polite permission request sentence conversion",
+  "type": "positive",
+  "input": "karunaakaralaa mata eliyata yanna dhenna puluvandha?",
+  "expectedContains": "පුලුවන්ද"
+},
+ {
+  "id": "Pos_Fun_0008",
+  "name": "Multi-sentence travel request with condition",
+  "type": "positive",
+  "input": "mata gamanak yanna onne. oyata mamath ekak yanna enna puluvanda? enna baeriae nam kamak naehae",
+  "expectedContains": "ගමනක්"
+},
+ {
+  "id": "Pos_Fun_0009",
+  "name": "Instruction with waiting and urgency",
+  "type": "positive",
+  "input": "oyaa oka karanakan api balagena innavaa. eka karala ikmnatama enna",
+  "expectedContains": "ඉක්ම්නටම"
+},
+ {
+  "id": "Pos_Fun_0010",
+  "name": "Sentence expressing tiredness",
+  "type": "positive",
+  "input": "mata harima mahansiyi.",
+  "expectedContains": "මහන්සි"
+},
+  {
+  "id": "Pos_Fun_0011",
+  "name": "Slang sentence expressing pain",
+  "type": "positive",
+  "input": "maara vaedenee",
+  "expectedContains": "වැඩෙනේ"
+},
+  {
+  "id": "Pos_Fun_0012",
+  "name": "Encouraging collective action sentence",
+  "type": "positive",
+  "input": "enna enna apith yanavaa",
+  "expectedContains": "යනවා"
+},
+  {
+  "id": "Pos_Fun_0013",
+  "name": "Formal group message with meeting requirement",
+  "type": "positive",
+  "input": "good morning guys. oyala ada thiyena meeting ekata anivarenma join venna one. godak dheeval thiyenava discuss karanna",
+  "expectedContains": "අනිවරෙන්ම"
+},
+ {
+  "id": "Pos_Fun_0014",
+  "name": "Polite confirmation with future response",
+  "type": "positive",
+  "input": "ow dear heta dhinaya aethulatha oyata api answer ekak dhennam",
+  "expectedContains": "හෙට"
+},
+ {
+  "id": "Pos_Fun_0015",
+  "name": "Past tense sentence describing a trip",
+  "type": "positive",
+  "input": "ow api giya sathiye trip gihin aavaa",
+  "expectedContains": "ගිය"
+},
+ {
+  "id": "Pos_Fun_0016",
+  "name": "Short sentence expressing refusal",
+  "type": "positive",
+  "input": "ovu mata epaa.",
+  "expectedContains": "එපා"
+},
+ {
+  "id": "Pos_Fun_0017",
+  "name": "Polite greeting with request",
+  "type": "positive",
+  "input": "ayubovan ! karunaakarala poth tika genna.",
+  "expectedContains": "පොත්"
+},
+ {
+  "id": "Pos_Fun_0018",
+  "name": "Question sentence requesting to bring an item",
+  "type": "positive",
+  "input": "gedhara enakota mata sini 1kg ekak aran enavadha?",
+  "expectedContains": "සිනි"
+},
+ {
+  "id": "Pos_Fun_0019",
+  "name": "Casual slang imperative sentence",
+  "type": "positive",
+  "input": "machan mehe varenko",
+  "expectedContains": "වරෙන්"
+},
+ {
+  "id": "Pos_Fun_0020",
+  "name": "Polite request asking for an ID document",
+  "type": "positive",
+  "input": "mata oyage NIC eka ganna puluvandha",
+  "expectedContains": "පුලුවන්ද"
+},
+ {
+  "id": "Pos_Fun_0021",
+  "name": "Casual confirmation sentence expressing realization",
+  "type": "positive",
+  "input": "oh yes, mata kiyanna ona une eka thama",
+  "expectedContains": "කියන්න"
+},
+ {
+  "id": "Pos_Fun_0022",
+  "name": "Sentence expressing agreement and need for a solution",
+  "type": "positive",
+  "input": "ovu eka thamam mama kiyanne api mekata visadhumak hoyaaganna onee",
+  "expectedContains": "විසදුමක්"
+},
+ {
+  "id": "Pos_Fun_0023",
+  "name": "Polite collective invitation sentence",
+  "type": "positive",
+  "input": "oyaala ehenam ennako",
+  "expectedContains": "එහෙනම්"
+},
+ {
+  "id": "Neg_Fun_0001",
+  "name": "Joined words without proper spacing",
+  "type": "negative",
+  "input": "mamageDharayanavaa",
+  "expectedContains": "error"
+},
+ {
+  "id": "Neg_Fun_0002",
+  "name": "Mixed Singlish with informal English slang",
+  "type": "negative",
+  "input": "mama gedhara yanavaa but actually idk what is happening m",
+  "expectedContains": "unsupported"
+},
+ {
+  "id": "Neg_Fun_0003",
+  "name": "Mixed English slang with emojis",
+  "type": "negative",
+  "input": "ya machan thats nice😁. mata mail address eka danna.",
+  "expectedContains": "unsupported"
+},
+ {
+  "id": "Neg_Fun_0004",
+  "name": "Excessive slang with repeated characters and symbols",
+  "type": "negative",
+  "input": "elaaaa machannnn adooo vaedak baraaaagaththaaaa!!!!!",
+  "expectedContains": "unsupported"
+},
+ {
+  "id": "Neg_Fun_0005",
+  "name": "Mixed technical terms and English abbreviations",
+  "type": "negative",
+  "input": "mama OTP eka enter karala idk login wenne naehae m",
+  "expectedContains": "unsupported"
+},
+ {
+  "id": "Neg_Fun_0006",
+  "name": "Joined words and missing spaces causing segmentation failure",
+  "type": "negative",
+  "input": "mama gedharayanavaa namuthmatabuseka hariyata hambune naehae",
+  "expectedContains": "error"
+},
+ {
+  "id": "Neg_Fun_0007",
+  "name": "Sentence with spelling errors and informal grammar",
+  "type": "negative",
+  "input": "mama gedhara yanavaa namuth vahina nisa daenma yanne nae",
+  "expectedContains": "invalid"
+},
+ {
+  "id": "Neg_Fun_0008",
+  "name": "Irregular spacing and line breaks with excessive punctuation",
+  "type": "negative",
+  "input": "mama    gedhara     yanavaa.\n\noyaa      enne\nkawadhadha???",
+  "expectedContains": "error"
+},
+ {
+  "id": "Neg_Fun_0009",
+  "name": "Symbols and numbers mixed with Singlish text",
+  "type": "negative",
+  "input": "mama gedhara yanavaa @ 7.30PM #bus$ eka %ennae",
+  "expectedContains": "error"
+},
+ {
+  "id": "Neg_Fun_0010",
+  "name": "Excessive punctuation and symbols causing parsing failure",
+  "type": "negative",
+  "input": "mama gedhara yanavaa!!!???###@@@ bus eka enavaadha???!!!",
+  "expectedContains": "error"
+}
+]
